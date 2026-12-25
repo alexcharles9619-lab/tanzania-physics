@@ -252,3 +252,207 @@ h
 .question strong {
   color: #004080;
 }
+/* SELF-ASSESSMENT PAGE */
+
+.assessment-page {
+  margin: 0;
+  padding: 0;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #243447;
+}
+
+/* HEADER */
+
+.assessment-header {
+  background: linear-gradient(135deg, #063970, #087e8b);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.assessment-header h1,
+.assessment-header p {
+  color: white;
+  margin: 8px 0;
+}
+
+/* NAVIGATION */
+
+.assessment-nav {
+  background: #063970;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.assessment-nav a {
+  color: white;
+  background: #125ca0;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.assessment-nav a:hover {
+  background: #ffb703;
+  color: #172b4d;
+}
+
+/* MAIN CONTENT */
+
+.assessment-main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 25px 15px;
+}
+
+.assessment-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.assessment-intro h2 {
+  color: #063970;
+}
+
+/* CLASS SELECTION */
+
+.class-selection {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.class-selection label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+#classSelect {
+  width: 100%;
+  max-width: 350px;
+  padding: 13px;
+  border: 2px solid #087e8b;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+/* TEST SECTION */
+
+.test-section {
+  margin-top: 35px;
+}
+
+.test-section[hidden] {
+  display: none;
+}
+
+.test-section h2 {
+  text-align: center;
+  color: #063970;
+  margin-bottom: 25px;
+}
+
+/* FIVE TESTS PER ROW */
+
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* TEST CARDS */
+
+.test-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-top: 5px solid #087e8b;
+  min-width: 0;
+}
+
+.test-card h3 {
+  color: #063970;
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.test-card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+
+.test-button {
+  display: block;
+  background: #087e8b;
+  color: white;
+  padding: 11px 8px;
+  margin-top: 10px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.test-button:hover {
+  background: #065b65;
+}
+
+.download-button {
+  background: #167447;
+}
+
+.download-button:hover {
+  background: #105633;
+}
+
+/* FOOTER */
+
+.assessment-footer {
+  background: #063970;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.assessment-footer p {
+  color: white;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+  .test-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+  .test-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .test-card {
+    padding: 15px 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .test-grid {
+    grid-template-columns: 1fr;
+  }
+}
