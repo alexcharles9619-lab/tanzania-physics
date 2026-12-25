@@ -1,193 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Self-Assessment Tests - Tanzania Physics Hub</title>
+  <title>Physics Self-Assessment | Tanzania Physics Hub</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="assessment-page">
 
-<header>
-  <h1>PHYSICS SELF-ASSESSMENT TESTS</h1>
-  <p>Test Your Physics Knowledge</p>
+<header class="assessment-header">
+  <h1>TANZANIA PHYSICS HUB</h1>
+  <p>Physics Self-Assessment Centre</p>
 </header>
 
-<nav>
+<nav class="assessment-nav">
   <a href="index.html">Home</a>
   <a href="olevel.html">O-Level</a>
   <a href="alevel.html">A-Level</a>
+  <a href="olevel-pastpapers.html">Past Papers</a>
   <a href="homework.html">Homework</a>
   <a href="self-assessment.html">Self-Assessment</a>
 </nav>
 
-<section class="content">
+<main class="assessment-main">
 
-  <h2>O-Level Physics Tests</h2>
+  <section class="assessment-intro">
+    <h2>Welcome to Physics Self-Assessment</h2>
 
-  <p>
-    Practice questions from different physics topics.
-    Attempt each test before checking its answers.
-  </p>
+    <p>
+      Select your class to access Physics practice tests.
+      Attempt the questions independently to assess your understanding.
+    </p>
+  </section>
 
-  <h3>Form One</h3>
-  <ul>
-    <li>Measurement</li>
-    <li>Density and Relative Density</li>
-    <li>Pressure</li>
-  </ul>
+  <section class="class-selection">
 
-  <h3>Form Two</h3>
-  <ul>
-    <li>Motion</li>
-    <li>Forces</li>
-    <li>Electricity</li>
-  </ul>
+    <h2>Select Your Class</h2>
 
-  <h3>Form Three</h3>
-  <ul>
-    <li>Waves</li>
-    <li>Light</li>
-    <li>Magnetism</li>
-  </ul>
+    <label for="classSelect">Choose your class:</label>
 
-  <h3>Form Four</h3>
-  <ul>
-    <li>Physics Revision Tests</li>
-    <li>Examination Practice</li>
-  </ul>
+    <select id="classSelect">
+      <option value="">-- Select Class --</option>
+      <option value="form1">Form One</option>
+      <option value="form2">Form Two</option>
+      <option value="form3">Form Three</option>
+      <option value="form4">Form Four</option>
+      <option value="form5">Form Five</option>
+      <option value="form6">Form Six</option>
+    </select>
 
-  <h2>A-Level Physics Tests</h2>
+  </section>
 
-  <h3>Form Five</h3>
-  <ul>
-    <h4>Measurement - Test 1 (2026)</h4>
+  <section id="testSection" class="test-section" hidden>
 
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
+    <h2 id="classTitle"></h2>
 
-<a href="tests/form-five-measurement-test1.pdf"
-   target="_blank" class="btn">
-   View Question Paper (PDF)
-</a>
+    <div id="testGrid" class="test-grid"></div>
 
-<a href="tests/form-five-measurement-test1.pdf"
-   download class="btn">
-   Download Question Paper
-</a>
-    <h4>Form Five Physics - Test 2 (2026)</h4>
+  </section>
 
-<p>Topics: Measurement, Dimensional Analysis,
-Errors and Scientific Investigation.</p>
+</main>
 
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
-
-<a href="tests/form-five-test2.pdf"
-   target="_blank" class="btn">
-   View Test 2 (PDF)
-</a>
-
-<a href="tests/form-five-test2.pdf"
-   download class="btn">
-   Download Test 2 (PDF)
-</a>
-    <h4>Form Five Physics - Test 3 (2026)</h4>
-
-<p>
-Topics: Measurement, Errors, Dimensional Analysis,
-Mechanics and Scientific Investigation.
-</p>
-
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
-
-<a href="tests/form-five-test3.pdf"
-   target="_blank" class="btn">
-   View Test 3 (PDF)
-</a>
-
-<a href="tests/form-five-test3.pdf"
-   download class="btn">
-   Download Test 3 (PDF)
-</a>
-    <h4>Form Five Physics - Test 4 (2026)</h4>
-
-<p>
-Topics: Measurement, Dimensional Analysis,
-Projectile Motion, Momentum, Newton's Laws
-and Scientific Investigation.
-</p>
-
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
-
-<a href="tests/form-five-test4.pdf"
-   target="_blank" class="btn">
-   View Test 4 (PDF)
-</a>
-
-<a href="tests/form-five-test4.pdf"
-   download class="btn">
-   Download Test 4 (PDF)
-</a>
-    <h4>Form Five Physics - Test 5 (2026)</h4>
-
-<p>
-Topics: Measurement Errors, Dimensional Analysis,
-Projectile Motion, Circular Motion, Newton's Laws
-and Scientific Investigation.
-</p>
-
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
-
-<a href="tests/form-five-test5.pdf"
-   target="_blank" class="btn">
-   View Test 5 (PDF)
-</a>
-
-<a href="tests/form-five-test5.pdf"
-   download class="btn">
-   Download Test 5 (PDF)
-</a>
-    <h4>Form Five Physics - Test 6 (2026)</h4>
-
-<p>
-Topics: Measurement, Dimensional Analysis,
-Errors, Circular Motion, Projectile Motion,
-Gravitation, Oscillations and Scientific Research.
-</p>
-
-<p>Duration: 3 Hours</p>
-<p>Total Questions: 10</p>
-
-<a href="tests/form-five-test6.pdf"
-   target="_blank" class="btn">
-   View Test 6 (PDF)
-</a>
-
-<a href="tests/form-five-test6.pdf"
-   download class="btn">
-   Download Test 6 (PDF)
-</a>
-    <li>Mechanics</li>
-    <li>Heat</li>
-    <li>Electrostatics</li>
-  </ul>
-
-  <h3>Form Six</h3>
-  
-
-</section>
-
-<footer>
+<footer class="assessment-footer">
   <p>&copy; 2026 Tanzania Physics Hub</p>
+  <p>Learning Physics Through Practice</p>
 </footer>
+
+<script>
+
+const tests = {
+
+  form1: [],
+  form2: [],
+  form3: [],
+  form4: [],
+
+  form5: [
+    {
+      title: "Test 1",
+      topic: "Measurement",
+      file: "tests/form-five-measurement-test1.pdf"
+    },
+    {
+      title: "Test 2",
+      topic: "Physics Practice",
+      file: "tests/form-five-test2.pdf"
+    },
+    {
+      title: "Test 3",
+      topic: "Physics Practice",
+      file: "tests/form-five-test3.pdf"
+    },
+    {
+      title: "Test 4",
+      topic: "Physics Practice",
+      file: "tests/form-five-test4.pdf"
+    },
+    {
+      title: "Test 5",
+      topic: "Physics Practice",
+      file: "tests/form-five-test5.pdf"
+    },
+    {
+      title: "Test 6",
+      topic: "Physics Practice",
+      file: "tests/form-five-test6.pdf"
+    }
+  ],
+
+  form6: []
+
+};
+
+const classNames = {
+  form1: "Form One",
+  form2: "Form Two",
+  form3: "Form Three",
+  form4: "Form Four",
+  form5: "Form Five",
+  form6: "Form Six"
+};
+
+const classSelect = document.getElementById("classSelect");
+const testSection = document.getElementById("testSection");
+const classTitle = document.getElementById("classTitle");
+const testGrid = document.getElementById("testGrid");
+
+classSelect.addEventListener("change", function() {
+
+  const selectedClass = this.value;
+
+  testGrid.replaceChildren();
+
+  if (!selectedClass) {
+    testSection.hidden = true;
+    return;
+  }
+
+  testSection.hidden = false;
+
+  classTitle.textContent =
+    classNames[selectedClass] + " Physics Tests";
+
+  const selectedTests = tests[selectedClass];
+
+  if (selectedTests.length === 0) {
+    const message = document.createElement("p");
+    message.textContent =
+      "Tests for this class will be added soon.";
+    testGrid.appendChild(message);
+    return;
+  }
+
+  selectedTests.forEach(function(test) {
+
+    const card = document.createElement("article");
+    card.className = "test-card";
+
+    const heading = document.createElement("h3");
+    heading.textContent = test.title;
+
+    const topic = document.createElement("p");
+    topic.textContent = test.topic;
+
+    const view = document.createElement("a");
+    view.href = test.file;
+    view.target = "_blank";
+    view.rel = "noopener";
+    view.className = "test-button";
+    view.textContent = "View Test";
+
+    const download = document.createElement("a");
+    download.href = test.file;
+    download.download = "";
+    download.className = "test-button download-button";
+    download.textContent = "Download";
+
+    card.append(heading, topic, view, download);
+    testGrid.appendChild(card);
+
+  });
+
+});
+
+</script>
 
 </body>
 </html>
